@@ -5,39 +5,39 @@
 
   const DVD_CHAPTERS = [
     {
-      title: 'Khúc Giao Mùa 2027',
+      title: 'Giao thừa 2027',
       image: 'assets/cover-newyear.jpg',
-      subtitle: 'Chúc mừng năm mới 2027, bé Diệu Vy. Mong khoảnh khắc đầu năm nay thật nhẹ nhàng và ấm áp với em.',
+      subtitle: 'Happy New Year bé Diệu Vy nha. Mong khoảnh khắc đầu năm nay của bé thật ấm và nhẹ lòng.',
       duration: 6,
     },
     {
-      title: 'Mùa Hoa Nở Dịu Dàng',
+      title: 'Những ngày nắng đẹp',
       image: 'assets/scene-blossoms.jpg',
-      subtitle: 'Mong năm mới mang đến cho bé thật nhiều ngày nắng đẹp, đi đâu cũng gặp điều dễ thương và người tử tế.',
+      subtitle: 'Sang năm mới chúc bé lúc nào cũng vui vẻ, đi đâu cũng gặp chuyện dễ thương và người biết thương mình.',
       duration: 6,
     },
     {
-      title: 'Ngọt Ngào Mỗi Ngày',
+      title: 'Nhớ giữ sức khỏe nha',
       image: 'assets/scene-tea.jpg',
-      subtitle: 'Luôn giữ sức khỏe, ăn ngon, ngủ thật sâu, và có những buổi chiều thảnh thơi nhâm nhi điều bé thích.',
+      subtitle: 'Ăn ngon hơn một chút, ngủ sớm hơn một chút, đừng để bản thân phải mệt hay suy nghĩ nhiều quá nhé.',
       duration: 6,
     },
     {
-      title: 'Giữ Mãi Nét Đáng Yêu',
+      title: 'Cứ đáng yêu như vậy',
       image: 'assets/scene-kitten.jpg',
-      subtitle: 'Chúc bé Diệu Vy lúc nào cũng giữ được đôi mắt lấp lánh, nụ cười trong veo và sự hồn nhiên rất riêng của mình.',
+      subtitle: 'Mong bé Diệu Vy luôn giữ được nét hồn nhiên, đôi mắt sáng và nụ cười rất riêng như lúc này.',
       duration: 6,
     },
     {
-      title: 'Gửi Điều Ước Lên Trời',
+      title: 'Mọi thứ cứ từ từ thôi',
       image: 'assets/scene-lanterns.jpg',
-      subtitle: 'Những dự định còn ấp ủ sẽ dần thành hình thật trọn vẹn — chậm rãi mà vững vàng, không cần vội vã.',
+      subtitle: 'Điều gì bé đang mong cũng sẽ sớm ghé tới theo cách nhẹ nhàng nhất. Cứ thoải mái đi theo nhịp của bé nha.',
       duration: 6,
     },
     {
       title: 'Happy New Year 2027',
       image: 'assets/cover-newyear.jpg',
-      subtitle: 'Cảm ơn bé Diệu Vy vì đã mang thật nhiều niềm vui nhỏ bé đến với thế giới này. Chúc năm 2027 thật bình an và rực rỡ nhé.',
+      subtitle: 'Cảm ơn bé Diệu Vy vì lúc nào cũng mang lại cảm giác dễ chịu đến thế. Năm 2027 thật bình an và nhiều niềm vui nha.',
       duration: 7,
     },
   ];
@@ -51,9 +51,9 @@
       main: '#d98797',
       accent: '#9f4759',
       tint: '#f8e6ea',
-      from: 'chúc năm mới 2027 thật dịu dàng',
+      from: 'chúc năm mới 2027 thật vui nha',
       image: 'assets/scene-blossoms.jpg',
-      wish: 'Chúc bé Diệu Vy bước sang năm 2027 thật êm ái. Những chuyện cũ chưa vui cứ khẽ khàng khép lại, để lòng mình nhẹ bẫng đón nắng mới nhé.',
+      wish: 'Sang 2027 rồi, chuyện gì làm bé buồn trong năm cũ cứ bỏ lại hết nha. Năm mới chỉ giữ lại những điều khiến bé thấy dễ chịu thôi.',
       placeholder: 'chạm để ghi một điều nhỏ khiến bé thấy vui hôm nay...',
     },
     {
@@ -66,8 +66,8 @@
       tint: '#ebe7f9',
       from: 'dành riêng cho bé Diệu Vy · 2027',
       image: 'assets/scene-lanterns.jpg',
-      wish: 'Không cần phải lúc nào cũng thật hoàn hảo — chỉ mong năm mới này bé luôn thấy an yên, được thương yêu đúng cách và mệt thì cứ nghỉ một chút.',
-      placeholder: 'chạm để gửi một điều ước theo đèn trời 2027...',
+      wish: 'Chúc bé Diệu Vy một năm thật êm. Không cần phải gồng lên lúc nào cũng ổn đâu, mệt một xíu thì cứ nghỉ ngơi cho thoải mái nhé.',
+      placeholder: 'chạm để gửi một điều ước nhỏ cho 2027...',
     },
     {
       id: 'vol-3',
@@ -79,7 +79,7 @@
       tint: '#fbeae3',
       from: 'chúc mỗi ngày đều có chút ngọt ngào',
       image: 'assets/scene-tea.jpg',
-      wish: 'Mong mỗi ngày của Diệu Vy đều có ít nhất một lý do nhỏ xíu để mỉm cười: một ly trà ngon, một bản nhạc hợp gu, hay một tin nhắn làm em ấm lòng.',
+      wish: 'Mong mỗi ngày của bé đều có vài chuyện nhỏ xíu làm mình bật cười. Một món đồ uống hợp vị, một bài nhạc hay, hay đơn giản là một buổi tối thật yên.',
       placeholder: 'chạm để viết món ngon hay nơi bé muốn ghé năm nay...',
     },
     {
@@ -90,9 +90,9 @@
       main: '#d8af55',
       accent: '#8f691b',
       tint: '#f9f1dc',
-      from: 'tỏa sáng theo nhịp điệu của riêng bé',
+      from: 'cứ vui vẻ theo nhịp của riêng bé',
       image: 'assets/scene-kitten.jpg',
-      wish: 'Chúc bé Diệu Vy năm 2027 tự tin tỏa sáng theo cách rất riêng — vừa dịu dàng, vừa bản lĩnh, làm điều mình yêu và luôn tự hào về chính mình.',
+      wish: 'Chúc bé năm nay làm được nhiều điều bé thích, tự tin với lựa chọn của mình và lúc nào cũng thấy vui khi nhìn lại.',
       placeholder: 'chạm để viết một mục tiêu dễ thương cho 2027...',
     },
     {
@@ -103,9 +103,9 @@
       main: '#7c9f7a',
       accent: '#486c46',
       tint: '#e6f0e5',
-      from: 'Happy New Year 2027 · với thật nhiều thương mến',
+      from: 'Happy New Year 2027 · gửi bé Diệu Vy',
       image: 'assets/cover-newyear.jpg',
-      wish: 'Happy New Year 2027, bé Diệu Vy. Mong mọi điều tốt đẹp nhất sẽ ghé thăm em đúng lúc, đủ đầy và thật dịu dàng trong suốt 365 ngày tới.',
+      wish: 'Happy New Year 2027 bé Diệu Vy. Mong mọi điều tốt lành và dịu dàng nhất đều ưu tiên ghé qua chỗ bé trước tiên nha.',
       placeholder: 'chạm để viết lời nhắn năm mới của riêng bé...',
     },
   ];
@@ -113,35 +113,35 @@
   const FORTUNE_SLIPS = [
     {
       tag: 'QUẺ NẮNG SỚM',
-      text: 'Đầu năm nắng nhẹ ghé hiên — sắp có một bất ngờ nho nhỏ nhưng đủ làm bé Diệu Vy mỉm cười cả ngày đó.',
+      text: 'Sắp có một chuyện vui nhỏ xíu ghé qua làm bé Diệu Vy cười cả buổi đó.',
     },
     {
       tag: 'QUẺ TRÀ ẤM',
-      text: 'Mọi việc trong năm 2027 sẽ trôi chảy nhẹ nhàng như tách trà ấm buổi sáng, lòng em luôn thư thái và an nhiên.',
+      text: 'Năm 2027 của bé sẽ trôi qua thật êm, ít chuyện đau đầu và nhiều buổi chiều thảnh thơi.',
     },
     {
-      tag: 'QUẺ HOA NỞ',
-      text: 'Những cố gắng thầm lặng của bé rồi sẽ nở hoa đúng hẹn, xinh đẹp và rực rỡ hơn cả điều em mong đợi.',
+      tag: 'QUẺ HOA HỒNG PHẤN',
+      text: 'Chúc bé năm nay lúc nào cũng xinh xắn, rạng rỡ và tự tin theo cách rất riêng của mình.',
     },
     {
-      tag: 'QUẺ ĐÈN TRỜI',
-      text: 'Điều ước bé giữ kín trong tim lúc giao thừa đang trên đường thành sự thật rồi — cứ tin vào những điều tử tế nhé.',
+      tag: 'QUẺ NGỦ NGON',
+      text: 'Tối nay ngủ thật sâu nha. Năm mới ít thức khuya, nhiều giấc mơ đẹp và sáng dậy thật tỉnh táo.',
     },
     {
-      tag: 'QUẺ MÂY TRẮNG',
-      text: 'Năm nay ít muộn phiền, nhiều giấc ngủ ngon, nhiều chuyến đi vui và thật nhiều khoảnh khắc đáng nhớ bên người thương.',
+      tag: 'QUẺ ĐỒ ĂN NGON',
+      text: 'Năm nay đi ăn đâu cũng trúng quán ngon, gọi món nào cũng hợp khẩu vị của bé hết.',
     },
     {
-      tag: 'QUẺ MÈO MAY MẮN',
-      text: 'Đi đâu cũng gặp người hiền, làm gì cũng gặp quý nhân giúp đỡ — vận may nhỏ xinh sẽ bám theo bé Diệu Vy suốt cả năm.',
+      tag: 'QUẺ BÌNH AN',
+      text: 'Đi đâu cũng thuận lợi, gặp ai cũng dễ thương, những điều lành cứ tự nhiên tìm tới bé.',
     },
     {
-      tag: 'QUẺ BÁNH NGỌT',
-      text: 'Chúc chiếc bụng bé lúc nào cũng vui với đồ ăn ngon, còn trái tim thì lúc nào cũng đầy ắp yêu thương dịu dàng.',
+      tag: 'QUẺ ĐIỀU ƯỚC',
+      text: 'Điều bé vừa nghĩ trong đầu lúc giao thừa có duyên lắm đó, cứ tin là nó sẽ sớm thành thật nha.',
     },
     {
-      tag: 'QUẺ PHÁO HOA',
-      text: '2027 là một chương mới thật sáng của bé Diệu Vy — cứ tự tin bước tới, vì phía trước toàn là những ngày rất đẹp.',
+      tag: 'QUẺ MAY MẮN',
+      text: 'Một năm mới nhẹ nhàng, nhiều tiếng cười và thật nhiều khoảnh khắc đáng nhớ đang chờ bé Diệu Vy phía trước.',
     },
   ];
 
@@ -705,15 +705,17 @@
     return { index: 0, chapter: DVD_CHAPTERS[0], startSec: 0 };
   }
 
-  function crossfadeFilmImage(src) {
+  function crossfadeFilmImage(chapter) {
     const nextSlot = state.activeImgSlot === 'A' ? 'B' : 'A';
     const nextImg = nextSlot === 'A' ? filmImgA : filmImgB;
     const prevImg = nextSlot === 'A' ? filmImgB : filmImgA;
-    nextImg.src = src;
+    nextImg.src = chapter.image;
+    nextImg.classList.toggle('img-portrait', Boolean(chapter.portrait));
     nextImg.classList.add('is-active');
     prevImg.classList.remove('is-active');
     state.activeImgSlot = nextSlot;
-    deskScreenImg.src = src;
+    deskScreenImg.src = chapter.image;
+    deskScreenImg.classList.toggle('img-portrait', Boolean(chapter.portrait));
   }
 
   function syncDvdUI(forceImage = false) {
@@ -727,7 +729,7 @@
     zoomDiscBtn.classList.remove('is-ejecting');
     trayEmptyNote.classList.toggle('is-visible', state.discLoaded);
     caseCaption.textContent = state.discLoaded
-      ? 'Đĩa đang phát trên máy DVD — chạm để xem màn hình nhé'
+      ? 'Đĩa đang phát trên máy DVD, chạm để xem màn hình nhé'
       : 'Chạm vào đĩa DVD để đưa vào máy phát nhé';
 
     dockPlayEjectLabel.textContent = state.discLoaded ? 'Eject' : 'Play';
@@ -735,7 +737,7 @@
     const { index, chapter } = getChapterAtSecond(state.dvdElapsed);
     if (forceImage || index !== state.dvdChapterIdx) {
       state.dvdChapterIdx = index;
-      crossfadeFilmImage(chapter.image);
+      crossfadeFilmImage(chapter);
     }
 
     filmChapterTitle.textContent = chapter.title;
@@ -889,11 +891,13 @@
     coverEmblem.textContent = book.emblem;
     coverTitle.textContent = book.title;
     coverImg.src = book.image;
+    coverImg.classList.toggle('img-portrait', Boolean(book.portrait));
     coverVol.textContent = book.volume;
 
     bookplateFrom.textContent = book.from;
     leftPageFooter.textContent = `${book.volume} · 2027`;
     spreadImg.src = book.image;
+    spreadImg.classList.toggle('img-portrait', Boolean(book.portrait));
     spreadWishText.textContent = book.wish;
     rightPageNumber.textContent = `TRANG ${state.currentBookIdx + 1}`;
     composerPageLabel.textContent = `TRANG ${state.currentBookIdx + 1} · LỜI NHẮN CỦA BÉ DIỆU VY`;
