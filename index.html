@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Happy New Year 2027 · Bé Diệu Vy</title>
+  <meta name="description" content="Một góc quà nhỏ xinh mừng năm mới 2027 dành riêng cho bé Diệu Vy.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f8e6ea'/%3E%3Ccircle cx='32' cy='18' r='11' fill='%23e88da3'/%3E%3Ccircle cx='45' cy='28' r='11' fill='%23e88da3'/%3E%3Ccircle cx='40' cy='43' r='11' fill='%23e88da3'/%3E%3Ccircle cx='24' cy='43' r='11' fill='%23e88da3'/%3E%3Ccircle cx='19' cy='28' r='11' fill='%23e88da3'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%23f7ca70'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell" data-stage="intro">
+    <!-- Top Floating Music Player Pill -->
+    <header class="music-pill-wrap" aria-label="Trình phát nhạc nền">
+      <div class="music-pill" id="musicPill">
+        <span class="music-pill__badge" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+        </span>
+        <div class="music-pill__meta">
+          <span class="music-pill__title" id="trackTitle">Khúc Giao Mùa 2027 · Bé Diệu Vy</span>
+        </div>
+        <div class="music-pill__controls">
+          <button type="button" class="music-pill__btn" id="prevTrackBtn" aria-label="Đổi giai điệu trước" title="Đổi giai điệu">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 20L9 12l10-8v16zM5 4h2v16H5z"/>
+            </svg>
+          </button>
+          <button type="button" class="music-pill__btn music-pill__btn--play" id="musicToggleBtn" aria-label="Phát hoặc tạm dừng nhạc nền" aria-pressed="false">
+            <svg class="icon-play" width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+            <svg class="icon-pause" width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6 5h4v14H6zm8 0h4v14h-4z"/>
+            </svg>
+          </button>
+          <button type="button" class="music-pill__btn" id="nextTrackBtn" aria-label="Đổi giai điệu tiếp theo" title="Đổi giai điệu">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M5 4l10 8-10 8V4zm12 0h2v16h-2z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Stage 1: Lush Blooming Flower Curtain -->
+    <section class="flower-intro" id="flowerIntro" aria-label="Màn hoa nở chúc mừng năm mới">
+      <canvas id="flowerCanvas" class="flower-intro__canvas"></canvas>
+      <div class="flower-intro__overlay" id="introOverlay">
+        <p class="flower-intro__eyebrow">Gửi bé Diệu Vy · Đêm Giao Thừa 2027</p>
+        <button type="button" class="reveal-btn" id="revealBtn">
+          <span class="reveal-btn__label">Chạm để mở quà</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Stage 2: Cozy Interactive Corner Desk Room -->
+    <main class="room-viewport" id="roomViewport" aria-label="Góc bàn quà năm mới dành cho bé Diệu Vy">
+      <div class="room-stage" id="roomStage">
+        <img
+          src="assets/room-backdrop.jpg"
+          alt="Góc bàn ấm áp với đèn dây vàng, ấm trà hoa và nến thơm"
+          class="room-stage__backdrop"
+          width="1344"
+          height="756"
+          fetchpriority="high"
+        >
+
+        <!-- Ambient warm fairy-light twinkle overlay -->
+        <div class="ambient-lights" aria-hidden="true">
+          <span class="fairy-glow" style="left: 16.5%; top: 27%;"></span>
+          <span class="fairy-glow" style="left: 27.5%; top: 29.5%;"></span>
+          <span class="fairy-glow" style="left: 38.5%; top: 21%;"></span>
+          <span class="fairy-glow" style="left: 49%; top: 21.5%;"></span>
+          <span class="fairy-glow" style="left: 63.5%; top: 24.5%;"></span>
+          <span class="fairy-glow" style="left: 74.5%; top: 28%;"></span>
+          <span class="fairy-glow" style="left: 85.5%; top: 26.5%;"></span>
+        </div>
+
+        <!-- Mini watercolor thumbnails resting inside the 3 clipped wall polaroids -->
+        <div class="wall-polaroid wall-polaroid--1" aria-hidden="true">
+          <img src="assets/scene-blossoms.jpg" alt="" loading="lazy">
+        </div>
+        <div class="wall-polaroid wall-polaroid--2" aria-hidden="true">
+          <img src="assets/scene-lanterns.jpg" alt="" loading="lazy">
+        </div>
+        <div class="wall-polaroid wall-polaroid--3" aria-hidden="true">
+          <img src="assets/scene-kitten.jpg" alt="" loading="lazy">
+        </div>
+
+        <!-- Interactive 5 Pastel Hardcover Wish Books on Left Desk -->
+        <div class="bookshelf" id="bookshelf" role="group" aria-label="Năm cuốn sổ lời chúc năm mới 2027">
+          <button type="button" class="shelf-book shelf-book--1" data-book="0" aria-label="Mở cuốn sổ 1: những ngày thật dịu">
+            <span class="shelf-book__top"></span>
+            <span class="shelf-book__side"></span>
+            <span class="shelf-book__spine">
+              <span class="shelf-book__emblem" aria-hidden="true">✿</span>
+              <span class="shelf-book__spine-title">những ngày dịu</span>
+              <span class="shelf-book__vol">01</span>
+            </span>
+          </button>
+          <button type="button" class="shelf-book shelf-book--2" data-book="1" aria-label="Mở cuốn sổ 2: một năm bình yên">
+            <span class="shelf-book__top"></span>
+            <span class="shelf-book__side"></span>
+            <span class="shelf-book__spine">
+              <span class="shelf-book__emblem" aria-hidden="true">✦</span>
+              <span class="shelf-book__spine-title">năm bình yên</span>
+              <span class="shelf-book__vol">02</span>
+            </span>
+          </button>
+          <button type="button" class="shelf-book shelf-book--3" data-book="2" aria-label="Mở cuốn sổ 3: cười nhiều hơn chút">
+            <span class="shelf-book__top"></span>
+            <span class="shelf-book__side"></span>
+            <span class="shelf-book__spine">
+              <span class="shelf-book__emblem" aria-hidden="true">❀</span>
+              <span class="shelf-book__spine-title">cười nhiều hơn</span>
+              <span class="shelf-book__vol">03</span>
+            </span>
+          </button>
+          <button type="button" class="shelf-book shelf-book--4" data-book="3" aria-label="Mở cuốn sổ 4: rực rỡ theo cách riêng">
+            <span class="shelf-book__top"></span>
+            <span class="shelf-book__side"></span>
+            <span class="shelf-book__spine">
+              <span class="shelf-book__emblem" aria-hidden="true">✧</span>
+              <span class="shelf-book__spine-title">rực rỡ riêng</span>
+              <span class="shelf-book__vol">04</span>
+            </span>
+          </button>
+          <button type="button" class="shelf-book shelf-book--5" data-book="4" aria-label="Mở cuốn sổ 5: trang riêng của Diệu Vy">
+            <span class="shelf-book__top"></span>
+            <span class="shelf-book__side"></span>
+            <span class="shelf-book__spine">
+              <span class="shelf-book__emblem" aria-hidden="true">♡</span>
+              <span class="shelf-book__spine-title">của Diệu Vy</span>
+              <span class="shelf-book__vol">05</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Interactive Retro Portable DVD Player in Corner Center -->
+        <div class="desk-dvd-player" id="deskDvdPlayer">
+          <button type="button" class="desk-dvd-hitbox" id="dvdPlayerTrigger" aria-label="Phóng to máy phát DVD chúc mừng năm mới">
+            <div class="portable-dvd portable-dvd--desk">
+              <div class="portable-dvd__lid">
+                <div class="portable-dvd__bezel">
+                  <div class="portable-dvd__screen">
+                    <div class="dvd-mini-display" id="deskDvdScreen">
+                      <img src="assets/cover-newyear.jpg" alt="" class="dvd-mini-display__img" id="deskScreenImg">
+                      <div class="dvd-mini-display__standby" id="deskStandby">
+                        <span class="dvd-logo-badge">DVD</span>
+                        <span class="dvd-standby-sub">2027 · Diệu Vy</span>
+                      </div>
+                      <div class="dvd-mini-display__scanlines" aria-hidden="true"></div>
+                      <span class="dvd-mini-display__time" id="deskTimecode">00:00:00</span>
+                    </div>
+                  </div>
+                  <div class="portable-dvd__speakers" aria-hidden="true">
+                    <span class="speaker-grille"></span>
+                    <span class="speaker-hinge"></span>
+                    <span class="speaker-grille"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="portable-dvd__base">
+                <div class="portable-dvd__disc-bay">
+                  <span class="disc-bay__rim"></span>
+                  <span class="disc-bay__btn"></span>
+                </div>
+                <div class="portable-dvd__keypad" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="portable-dvd__front-lip" aria-hidden="true">
+                  <span class="dvd-led" id="deskDvdLed"></span>
+                  <span class="dvd-ports"></span>
+                </div>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Interactive Open Translucent DVD Jewel Case on Desk -->
+        <button type="button" class="desk-dvd-case" id="dvdCaseTrigger" aria-label="Mở hộp đĩa DVD Happy New Year 2027 dành tặng bé Diệu Vy">
+          <span class="jewel-desk">
+            <span class="jewel-desk__left">
+              <img src="assets/cover-newyear.jpg" alt="Bìa đĩa Happy New Year 2027" class="jewel-desk__cover">
+              <span class="jewel-desk__tag">2027 · Diệu Vy</span>
+            </span>
+            <span class="jewel-desk__spine" aria-hidden="true"></span>
+            <span class="jewel-desk__right">
+              <span class="jewel-desk__tray">
+                <span class="jewel-desk__disc" id="deskDisc">
+                  <img src="assets/scene-blossoms.jpg" alt="" class="jewel-desk__disc-art">
+                  <span class="jewel-desk__disc-sheen"></span>
+                  <span class="jewel-desk__disc-hub"></span>
+                </span>
+              </span>
+            </span>
+          </span>
+        </button>
+
+        <!-- Wooden Framed Keepsake resting on Right Back Desk -->
+        <button type="button" class="desk-frame" id="deskFrameTrigger" aria-label="Xem khung ảnh kỷ niệm năm mới 2027 của bé Diệu Vy">
+          <span class="wood-frame">
+            <span class="wood-frame__mat">
+              <img src="assets/scene-kitten.jpg" alt="Chú mèo nhỏ bên đèn lồng năm mới" class="wood-frame__img">
+              <span class="wood-frame__caption">bé Diệu Vy · 2027</span>
+            </span>
+          </span>
+        </button>
+
+        <!-- Interactive Subtle Hotspots on Baked Desk Props -->
+        <button type="button" class="prop-hotspot prop-hotspot--notebook" id="fortuneTrigger" aria-label="Mở sổ rút quẻ nhỏ đầu năm 2027" title="Rút quẻ nhỏ đầu năm 2027">
+          <span class="prop-pulse" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" class="prop-hotspot prop-hotspot--candle" id="candleTrigger" aria-label="Chạm vào ngọn nến ước nguyện" title="Thắp sáng điều ước 2027">
+          <span class="candle-flame-glow" id="candleGlow" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" class="prop-hotspot prop-hotspot--tea" id="teaTrigger" aria-label="Chạm vào tách trà ấm" title="Nhâm nhi một lời chúc nhỏ">
+          <span class="tea-steam" id="teaSteam" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+        </button>
+      </div>
+
+      <!-- Subtle Guide Pill on Desk -->
+      <div class="desk-hint" id="deskHint" role="status" aria-live="polite">
+        Chạm vào hộp đĩa DVD, từng cuốn sổ, hoặc sổ nhỏ góc trái để khám phá quà 2027 nhé
+      </div>
+
+      <!-- Subtle Toast for Micro-Delights -->
+      <div class="wish-toast" id="wishToast" role="status" aria-live="polite"></div>
+
+      <!-- Floating Bottom Dock (Sound + Play/Eject) just like the video -->
+      <div class="bottom-dock" id="bottomDock">
+        <button type="button" class="dock-btn dock-btn--icon" id="dockSoundBtn" aria-label="Bật hoặc tắt âm thanh" aria-pressed="false">
+          <svg class="sound-on-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg class="sound-off-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+        <button type="button" class="dock-btn dock-btn--primary" id="dockPlayEjectBtn">
+          <span id="dockPlayEjectLabel">Play</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Overlay 1: Zoomed Open DVD Jewel Case -->
+    <div class="scene-modal" id="caseModal" role="dialog" aria-modal="true" aria-label="Hộp đĩa DVD Happy New Year 2027" hidden>
+      <div class="scene-modal__scrim" data-close-modal></div>
+      <div class="case-zoom-wrap">
+        <button type="button" class="modal-back-pill" data-close-modal>← Quay lại bàn</button>
+        <div class="jewel-zoom" id="jewelZoom">
+          <div class="jewel-zoom__left">
+            <img src="assets/cover-newyear.jpg" alt="Bìa DVD Happy New Year 2027" class="jewel-zoom__cover">
+            <div class="jewel-zoom__overlay">
+              <span class="jewel-zoom__kicker">HAPPY NEW YEAR 2027</span>
+              <h2 class="jewel-zoom__title">bé Diệu Vy</h2>
+              <p class="jewel-zoom__sub">Một cuộn phim nhỏ cho năm mới thật dịu dàng</p>
+            </div>
+          </div>
+          <div class="jewel-zoom__hinge" aria-hidden="true"></div>
+          <div class="jewel-zoom__right">
+            <div class="jewel-zoom__tray">
+              <button type="button" class="dvd-disc-large" id="zoomDiscBtn" aria-label="Chạm vào đĩa DVD để phát trên máy">
+                <img src="assets/scene-blossoms.jpg" alt="" class="dvd-disc-large__art">
+                <span class="dvd-disc-large__holo" aria-hidden="true"></span>
+                <span class="dvd-disc-large__label">
+                  <span>2027</span>
+                  <small>Diệu Vy</small>
+                </span>
+                <span class="dvd-disc-large__center" aria-hidden="true"></span>
+              </button>
+              <div class="jewel-zoom__empty-note" id="trayEmptyNote" aria-live="polite">
+                <span>Đĩa đang chạy trong máy DVD</span>
+                <button type="button" class="inline-chip-btn" id="openPlayerFromEmptyBtn">Xem màn hình DVD</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="modal-caption" id="caseCaption">Chạm vào đĩa DVD để đưa vào máy phát nhé</p>
+      </div>
+    </div>
+
+    <!-- Overlay 2: Zoomed Retro Portable DVD Player -->
+    <div class="scene-modal" id="dvdModal" role="dialog" aria-modal="true" aria-label="Máy phát DVD chúc mừng năm mới bé Diệu Vy" hidden>
+      <div class="scene-modal__scrim" data-close-modal></div>
+      <div class="dvd-zoom-wrap">
+        <div class="dvd-zoom-topbar">
+          <button type="button" class="modal-back-pill" data-close-modal>← Quay lại bàn</button>
+          <span class="dvd-zoom-chapter-pill" id="dvdChapterPill">Chương 1 / 6</span>
+        </div>
+
+        <div class="portable-dvd portable-dvd--zoom">
+          <div class="portable-dvd__lid">
+            <div class="portable-dvd__bezel">
+              <div class="portable-dvd__screen portable-dvd__screen--zoom">
+                <div class="film-stage" id="filmStage">
+                  <img src="assets/cover-newyear.jpg" alt="Cảnh chúc mừng năm mới" class="film-stage__img is-active" id="filmImgA">
+                  <img src="assets/scene-blossoms.jpg" alt="" class="film-stage__img" id="filmImgB">
+                  <canvas id="filmSparkleCanvas" class="film-stage__sparkles" aria-hidden="true"></canvas>
+                  <div class="film-stage__vignette" aria-hidden="true"></div>
+                  <div class="film-stage__scanlines" aria-hidden="true"></div>
+
+                  <!-- Standby DVD Menu if disc ejected -->
+                  <div class="film-stage__standby" id="zoomStandby">
+                    <div class="standby-card">
+                      <span class="dvd-logo-badge dvd-logo-badge--lg">DVD</span>
+                      <p>Chưa có đĩa trong khay</p>
+                      <button type="button" class="inline-chip-btn" id="insertDiscFromZoomBtn">Đưa đĩa 2027 vào máy</button>
+                    </div>
+                  </div>
+
+                  <!-- Active Film HUD -->
+                  <div class="film-stage__hud" id="filmHud">
+                    <div class="film-hud__top">
+                      <span class="film-hud__rec"><i aria-hidden="true"></i> PLAY</span>
+                      <span class="film-hud__chapter" id="filmChapterTitle">Khúc Giao Mùa 2027</span>
+                    </div>
+                    <div class="film-hud__bottom">
+                      <p class="film-hud__subtitle" id="filmSubtitle"></p>
+                      <div class="film-hud__meta">
+                        <div class="film-progress">
+                          <span class="film-progress__fill" id="filmProgressFill"></span>
+                        </div>
+                        <span class="film-hud__timecode" id="zoomTimecode">00:00:00</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="portable-dvd__speakers" aria-hidden="true">
+                <span class="speaker-grille"></span>
+                <span class="speaker-hinge"></span>
+                <span class="speaker-grille"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portable-dvd__base portable-dvd__base--zoom">
+            <div class="portable-dvd__disc-bay">
+              <span class="disc-bay__rim">
+                <span class="disc-bay__brand">DIỆU VY · 2027 EDITION</span>
+              </span>
+              <button type="button" class="disc-bay__eject-hw" id="hwEjectBtn" title="Lấy đĩa ra" aria-label="Lấy đĩa ra">⏏</button>
+            </div>
+            <div class="portable-dvd__controls">
+              <button type="button" class="hw-btn" id="hwPrevBtn" aria-label="Cảnh trước" title="Cảnh trước">⏮</button>
+              <button type="button" class="hw-btn hw-btn--main" id="hwPlayPauseBtn" aria-label="Phát hoặc tạm dừng" title="Phát / Tạm dừng">⏯</button>
+              <button type="button" class="hw-btn" id="hwNextBtn" aria-label="Cảnh tiếp theo" title="Cảnh tiếp theo">⏭</button>
+              <button type="button" class="hw-btn" id="hwRestartBtn" aria-label="Xem lại từ đầu" title="Xem lại từ đầu">↺</button>
+              <button type="button" class="hw-btn" id="hwMusicBtn" aria-label="Nhạc nền" title="Nhạc nền">♪</button>
+              <button type="button" class="hw-btn" id="hwBackBtn" data-close-modal aria-label="Thu nhỏ" title="Quay lại bàn">✕</button>
+            </div>
+            <div class="portable-dvd__front-lip">
+              <span class="dvd-led is-on" id="zoomDvdLed"></span>
+              <span class="dvd-ports"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay 3: Interactive Wish Book (Cover Preview -> 2-Page Writable Spread) -->
+    <div class="scene-modal" id="bookModal" role="dialog" aria-modal="true" aria-label="Cuốn sổ lời chúc năm mới" hidden>
+      <div class="scene-modal__scrim" data-close-modal></div>
+      <div class="book-stage-wrap" id="bookStageWrap" data-book-view="cover">
+        <div class="book-topbar">
+          <button type="button" class="modal-back-pill" data-close-modal>← Cất sổ lên kệ</button>
+          <div class="book-switcher" id="bookSwitcher" aria-label="Chọn cuốn sổ khác"></div>
+        </div>
+
+        <!-- Cover View -->
+        <button type="button" class="book-cover-card" id="bookCoverCard" aria-label="Chạm vào bìa sổ để mở đọc">
+          <span class="book-cover-card__band">
+            <span class="book-cover-card__emblem" id="coverEmblem">✿</span>
+          </span>
+          <span class="book-cover-card__body">
+            <span class="book-cover-card__title" id="coverTitle">những ngày thật dịu</span>
+            <span class="book-cover-card__polaroid">
+              <img src="assets/scene-blossoms.jpg" alt="" id="coverImg">
+              <span class="book-cover-card__heart" aria-hidden="true">♡</span>
+            </span>
+            <span class="book-cover-card__vol" id="coverVol">VOLUME 1</span>
+            <span class="book-cover-card__cta">Chạm để mở sổ</span>
+          </span>
+        </button>
+
+        <!-- Open 2-Page Spread View -->
+        <div class="book-spread" id="bookSpread">
+          <div class="book-page book-page--left">
+            <div class="bookplate" id="bookplate">
+              <span class="bookplate__heart" aria-hidden="true">♡</span>
+              <span class="bookplate__label">CUỐN SỔ NÀY THUỘC VỀ</span>
+              <h2 class="bookplate__name" id="bookplateName">bé Diệu Vy</h2>
+              <span class="bookplate__from" id="bookplateFrom">chúc năm mới 2027 thật dịu dàng</span>
+            </div>
+            <div class="book-page__footer">
+              <span id="leftPageFooter">VOLUME 1 · 2027</span>
+            </div>
+          </div>
+
+          <div class="book-spine-crease" aria-hidden="true"></div>
+
+          <div class="book-page book-page--right">
+            <div class="book-right-content">
+              <figure class="book-polaroid">
+                <img src="assets/scene-blossoms.jpg" alt="Tranh minh họa năm mới" id="spreadImg">
+              </figure>
+              <p class="book-wish-text" id="spreadWishText"></p>
+
+              <button type="button" class="book-user-note-area" id="openNoteEditorBtn" aria-label="Chạm để viết lời nhắn năm mới của bé Diệu Vy">
+                <span class="book-user-note-text" id="spreadUserNote">chạm để viết điều ước nhỏ của bé...</span>
+              </button>
+            </div>
+            <div class="book-page__footer book-page__footer--right">
+              <span class="book-page__heart" aria-hidden="true">♡</span>
+              <span id="rightPageNumber">TRANG 1</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Lined Note Composer (matching video 0:14-0:16) -->
+        <form class="note-composer" id="noteComposer" hidden>
+          <div class="note-composer__head">
+            <span class="note-composer__label" id="composerPageLabel">TRANG 1 · GHI CHÚ CỦA BÉ DIỆU VY</span>
+            <button type="button" class="note-composer__close" id="closeComposerBtn" aria-label="Đóng khung viết">✕</button>
+          </div>
+          <label for="noteInput" class="sr-only">Viết điều ước hoặc lời nhắn của bé</label>
+          <textarea
+            id="noteInput"
+            class="note-composer__input"
+            rows="3"
+            maxlength="240"
+            placeholder="viết điều ước năm mới 2027 của bé ở đây..."
+          ></textarea>
+          <div class="note-composer__actions">
+            <span class="note-composer__saved-hint">Tự động lưu trên máy này</span>
+            <button type="submit" class="note-composer__done" id="saveNoteBtn">Lưu lại</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Overlay 4: Speckled Notebook ("Quẻ nhỏ đầu năm 2027") -->
+    <div class="scene-modal" id="fortuneModal" role="dialog" aria-modal="true" aria-label="Sổ rút quẻ nhỏ đầu năm 2027" hidden>
+      <div class="scene-modal__scrim" data-close-modal></div>
+      <div class="fortune-card">
+        <button type="button" class="modal-close-x" data-close-modal aria-label="Đóng">✕</button>
+        <span class="fortune-card__eyebrow">SỔ TAY ĐẦU NĂM · 2027</span>
+        <h2 class="fortune-card__title">Quẻ nhỏ dịu dàng cho bé Diệu Vy</h2>
+        <div class="fortune-slip" id="fortuneSlip">
+          <span class="fortune-slip__tag" id="fortuneTag">QUẺ NẮNG SỚM</span>
+          <p class="fortune-slip__text" id="fortuneText">Chạm nút bên dưới để mở một lời chúc nhỏ xinh dành riêng cho bé nhé.</p>
+        </div>
+        <button type="button" class="fortune-draw-btn" id="drawFortuneBtn">Rút một quẻ đầu năm</button>
+      </div>
+    </div>
+
+    <!-- Overlay 5: Framed Keepsake Zoom -->
+    <div class="scene-modal" id="frameModal" role="dialog" aria-modal="true" aria-label="Thiệp kỷ niệm năm mới bé Diệu Vy" hidden>
+      <div class="scene-modal__scrim" data-close-modal></div>
+      <div class="frame-zoom-card">
+        <button type="button" class="modal-close-x" data-close-modal aria-label="Đóng">✕</button>
+        <div class="frame-zoom-mat">
+          <img src="assets/scene-kitten.jpg" alt="Chú mèo nhỏ bên đèn lồng năm mới" class="frame-zoom-img">
+          <div class="frame-zoom-copy">
+            <span class="frame-zoom-date">01 · 01 · 2027</span>
+            <h2 class="frame-zoom-title">Happy New Year, bé Diệu Vy</h2>
+            <p class="frame-zoom-note">
+              Mong cả 365 ngày sắp tới của bé đều êm dịu như ánh đèn vàng đêm giao thừa — đủ bình an để mỉm cười, đủ ngọt ngào để nhớ mãi, và đủ rực rỡ để em tự hào về chính mình.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Sparkle / Petal Celebration Layer -->
+    <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
