@@ -232,10 +232,40 @@
         </button>
       </div>
 
-      <!-- Subtle Guide Pill on Desk -->
+      <!-- Subtle Guide Pill on Desk (Desktop) -->
       <div class="desk-hint" id="deskHint" role="status" aria-live="polite">
         Chạm vào hộp đĩa DVD, từng cuốn sổ, hoặc sổ nhỏ góc trái để khám phá quà 2027 nhé
       </div>
+
+      <!-- Mobile Cozy Quick-Access Gift Tray (Mobile Only) -->
+      <section class="mobile-tray" aria-label="Chọn nhanh món quà trên bàn">
+        <p class="mobile-tray__title">Góc quà 2027 · Bé Diệu Vy</p>
+        <div class="mobile-tray__actions">
+          <button type="button" class="mobile-chip" data-mobile-action="case">
+            <span class="mobile-chip__dot mobile-chip__dot--rose" aria-hidden="true">◉</span>
+            <span>Hộp đĩa DVD</span>
+          </button>
+          <button type="button" class="mobile-chip" data-mobile-action="dvd">
+            <span class="mobile-chip__dot mobile-chip__dot--gold" aria-hidden="true">▶</span>
+            <span>Xem phim</span>
+          </button>
+          <button type="button" class="mobile-chip" data-mobile-action="frame">
+            <span class="mobile-chip__dot mobile-chip__dot--coral" aria-hidden="true">✿</span>
+            <span>Khung ảnh</span>
+          </button>
+          <button type="button" class="mobile-chip" data-mobile-action="fortune">
+            <span class="mobile-chip__dot mobile-chip__dot--lav" aria-hidden="true">✦</span>
+            <span>Quẻ đầu năm</span>
+          </button>
+        </div>
+        <div class="mobile-tray__books" role="group" aria-label="Năm cuốn sổ lời chúc">
+          <button type="button" class="mobile-book-pill mobile-book-pill--1" data-mobile-book="0">Sổ 1</button>
+          <button type="button" class="mobile-book-pill mobile-book-pill--2" data-mobile-book="1">Sổ 2</button>
+          <button type="button" class="mobile-book-pill mobile-book-pill--3" data-mobile-book="2">Sổ 3</button>
+          <button type="button" class="mobile-book-pill mobile-book-pill--4" data-mobile-book="3">Sổ 4</button>
+          <button type="button" class="mobile-book-pill mobile-book-pill--5" data-mobile-book="4">Sổ 5</button>
+        </div>
+      </section>
 
       <!-- Subtle Toast for Micro-Delights -->
       <div class="wish-toast" id="wishToast" role="status" aria-live="polite"></div>

@@ -1039,6 +1039,36 @@
     });
   });
 
+  // Mobile quick-access gift tray bindings
+  document.querySelectorAll('[data-mobile-book]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.dataset.mobileBook || 0);
+      openBook(idx, 'cover');
+    });
+  });
+
+  document.querySelectorAll('[data-mobile-action]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const action = btn.dataset.mobileAction;
+      if (action === 'case') {
+        syncDvdUI(false);
+        openModal('case');
+      } else if (action === 'dvd') {
+        if (!state.discLoaded) {
+          loadAndPlayDisc({ openPlayerAfter: true });
+        } else {
+          syncDvdUI(false);
+          openModal('dvd');
+        }
+      } else if (action === 'frame') {
+        openModal('frame');
+      } else if (action === 'fortune') {
+        openModal('fortune');
+        if (state.fortuneIdx === -1) drawFortune();
+      }
+    });
+  });
+
   bookCoverCard.addEventListener('click', () => {
     state.bookView = 'spread';
     renderBook();
