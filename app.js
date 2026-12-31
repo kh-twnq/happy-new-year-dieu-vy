@@ -7,7 +7,7 @@
     {
       title: 'Giao thừa 2027',
       image: 'assets/cover-newyear.jpg',
-      subtitle: 'Happy New Year bé Diệu Vy nha. Mong khoảnh khắc đầu năm nay của bé thật ấm và nhẹ lòng.',
+      subtitle: 'Happy New Year bé Diệu Vy nha. Mong khoảnh khắc đầu năm nay của bé thật ấm áp và nhẹ nhàng.',
       duration: 6,
     },
     {
@@ -19,7 +19,7 @@
     {
       title: 'Nhớ giữ sức khỏe nha',
       image: 'assets/scene-tea.jpg',
-      subtitle: 'Ăn ngon hơn một chút, ngủ sớm hơn một chút, đừng để bản thân phải mệt hay suy nghĩ nhiều quá nhé.',
+      subtitle: 'Ăn ngon hơn một chút, ngủ sớm hơn một chút, đừng để bản thân phải mệt hay suy nghĩ nhiều quá nhe.',
       duration: 6,
     },
     {
@@ -66,7 +66,7 @@
       tint: '#ebe7f9',
       from: 'dành riêng cho bé Diệu Vy · 2027',
       image: 'assets/scene-lanterns.jpg',
-      wish: 'Chúc bé Diệu Vy một năm thật êm. Không cần phải gồng lên lúc nào cũng ổn đâu, mệt một xíu thì cứ nghỉ ngơi cho thoải mái nhé.',
+      wish: 'Chúc bé Diệu Vy một năm thật chill. Không cần phải gồng lên lúc nào cũng ổn đâu, mệt một xíu thì cứ nghỉ ngơi cho thoải mái nhé.',
       placeholder: 'chạm để gửi một điều ước nhỏ cho 2027...',
     },
     {
@@ -79,7 +79,7 @@
       tint: '#fbeae3',
       from: 'chúc mỗi ngày đều có chút ngọt ngào',
       image: 'assets/scene-tea.jpg',
-      wish: 'Mong mỗi ngày của bé đều có vài chuyện nhỏ xíu làm mình bật cười. Một món đồ uống hợp vị, một bài nhạc hay, hay đơn giản là một buổi tối thật yên.',
+      wish: 'Mong mỗi ngày của bé đều có vài chuyện nhỏ xíu làm em vui. Một món đồ uống hợp vị, một bài nhạc hay, hay đơn giản là một buổi tối thật chill.',
       placeholder: 'chạm để viết món ngon hay nơi bé muốn ghé năm nay...',
     },
     {
